@@ -208,3 +208,6 @@ __marimo__/
 
 # Virtual Environment
 venv/
+
+# Environment variables
+.env
