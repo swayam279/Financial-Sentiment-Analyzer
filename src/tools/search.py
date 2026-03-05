@@ -3,7 +3,7 @@ from dotenv import load_dotenv
 from newsapi import NewsApiClient
 import json
 
-def get_news_articles(query: str):
+def fetch_news_articles(query: str):
     """
     Fetches news articles for a given query using the NewsAPI.
     Args:
@@ -53,7 +53,7 @@ def get_news_articles(query: str):
 
 if __name__ == '__main__':
     # We can make the query more specific for better results
-    aapl_news = get_news_articles('Apple Inc stock')
+    aapl_news = fetch_news_articles('Apple Inc stock')
     
     if aapl_news:
         print(f"Found {len(aapl_news)} news articles for 'Apple Inc stock':")
